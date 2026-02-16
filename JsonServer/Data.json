@@ -1,0 +1,93 @@
+{
+"packages": [
+    {
+      "id": 1,
+      "name":"باقة الورود",
+      "price": 150,
+      "img": "https://res.cloudinary.com/dswehdo2v/image/upload/v1742712482/Cheers-Birthday-Balloon-Bouquet_s7aql1.jpg",
+      "categories": {
+        "ar": ["الورود"],
+        "en": ["Roses"]
+      },
+      "date": "2023-10-01",
+      "isBestSeller": true
+    },
+    {
+      "id": 2,
+      "name":"باقة بلوم كب",
+      "price": 200,
+      "img": "https://res.cloudinary.com/dswehdo2v/image/upload/v1742546893/61oRglzG7bL._AC_UF894_1000_QL80__f6edvr.jpg",
+      "categories": {
+        "ar": ["البالون"],
+        "en": ["Balloons"]
+      },
+      "date": "2023-09-15",
+      "isBestSeller": false
+    },
+    {
+      "id": 3,
+      "name":"باقة بالون وشيكولاتة",
+      "price": 180,
+      "img": "https://res.cloudinary.com/dswehdo2v/image/upload/v1742712484/87FAE9BF-3EB0-44CE-B88B-5679EE605DD1_700x700_uwiamq.jpg",
+      "categories": {
+        "ar": ["الشوكلاتة"],
+        "en": ["Chocolate"]
+      },
+      "date": "2023-10-05",
+      "isBestSeller": true
+    },
+    {
+      "id": 4,
+      "name":"باقة البالون السادة",
+      "price": 250,
+      "img": "https://res.cloudinary.com/dswehdo2v/image/upload/v1742712482/Burgundy-and-rose-gold_gbb3mp.jpg",
+      "categories": {
+        "ar": ["الورود", "البالون"],
+        "en": ["Roses", "Balloons"]
+      },
+      "date": "2023-09-20",
+      "isBestSeller": false
+    }
+  ],
+"sales": [
+    {
+      "id": 1,
+      "name":"عرض الورود الخاص",
+      "price": 200,
+      "discounted": 150,
+      "img": "https://res.cloudinary.com/dswehdo2v/image/upload/v1742712482/Cheers-Birthday-Balloon-Bouquet_s7aql1.jpg",
+      "categories": {
+        "ar": ["الورود"],
+        "en": ["Roses"]
+      },
+      "date": "2023-10-10"
+    },
+    {
+      "id": 2,
+      "name":"عرض الشوكلاتة المميز" ,
+      "price": 180,
+      "discounted": 120,
+      "img": "https://res.cloudinary.com/dswehdo2v/image/upload/v1742712484/87FAE9BF-3EB0-44CE-B88B-5679EE605DD1_700x700_uwiamq.jpg",
+      "categories": {
+        "ar": ["الشوكلاتة"],
+        "en": ["Chocolate"]
+      },
+      "date": "2023-10-12"
+    },
+    {
+      "id": 3,
+      "name": "عرض البالون الاحتفالي",
+      "price": 220,
+      "discounted": 180,
+      "img": "https://res.cloudinary.com/dswehdo2v/image/upload/v1742546893/61oRglzG7bL._AC_UF894_1000_QL80__f6edvr.jpg",
+      "categories": {
+        "ar": ["البالون"],
+        "en": ["Balloons"]
+      },
+      "date": "2023-10-08"
+    }
+  ],
+
+"categories": [],
+"orders": []
+}
