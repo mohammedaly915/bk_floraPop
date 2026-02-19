@@ -5,8 +5,13 @@ module.exports = {
     extend: {
       colors: {
         floraPink: "#f9517b",
-        floraPeach: "#ffefe0",
+        floraPeach: "#efd5c4",
+        floraThird:"#efd5c4",
+        floraFifth:"#80492b"
       },
+      fontFamily:{
+        floraFont:['cairo','poppins']
+      }
     },
   },
   plugins: [],
